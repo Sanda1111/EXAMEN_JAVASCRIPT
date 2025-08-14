@@ -1,0 +1,166 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #c27130, #58a500);
+  color: #222;
+  margin: 0;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(1, 124, 114, 0.15);
+  max-width: 600px;
+  width: 100%;
+  padding: 24px;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #004f63;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+form {
+  margin-bottom: 2rem;
+  border: 2px solid #007ea5;
+  padding: 15px 20px;
+  border-radius: 12px;
+  background: #f9f7ff;
+}
+
+form textarea {
+  width: 100%;
+  font-size: 1rem;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1.5px solid #007074;
+  resize: vertical;
+  margin-bottom: 10px;
+}
+
+form button {
+  background-color: #b46c00;
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #007e82;
+}
+
+.feedback {
+  color: red;
+  margin-top: 5px;
+  font-weight: 600;
+  text-align: center;
+}
+
+#messages {
+  list-style: none;
+  padding: 0;
+  max-height: 50vh;
+  overflow-y: auto;
+  margin: 0 0 2rem 0;
+}
+
+#messages li {
+  background: #f0f0ff;
+  border: 2px solid #0051e9;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  padding: 14px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(102, 126, 234, 0.3);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#messages li:hover {
+  border-color: #794a1e;
+  box-shadow: 0 4px 14px rgba(220, 192, 248, 0.6);
+  background: #e6e6ff;
+}
+
+.message-info {
+  flex-grow: 1;
+}
+
+.message-author {
+  color: #007382;
+  font-weight: 700;
+  cursor: pointer;
+  margin-right: 10px;
+  text-decoration: underline;
+}
+
+button.edit-btn, button.delete-btn {
+  margin-left: 10px;
+  padding: 5px 10px;
+  font-size: 0.9rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button.edit-btn {
+  background-color: #006482;
+  color: white;
+}
+
+button.edit-btn:hover {
+  background-color: #ca6200;
+}
+
+button.delete-btn {
+  background-color: #b22222;
+  color: white;
+}
+
+button.delete-btn:hover {
+  background-color: #800000;
+}
+
+#details {
+  background: #fafaff;
+  border: 2px solid #b47b00;
+  border-radius: 16px;
+  padding: 20px 25px;
+  box-shadow: 0 8px 24px rgba(118, 75, 162, 0.2);
+  color: #333;
+  min-height: 140px;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+#resetFilter {
+  background-color: #667eea;
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+#resetFilter:hover {
+  background-color: #4b0082;
+}
