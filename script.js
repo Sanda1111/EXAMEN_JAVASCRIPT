@@ -4,7 +4,7 @@ const currentUserId = 2;
 
 const messagesList = document.getElementById("messages");
 const detailsDiv = document.getElementById("details");
-const form = document.getElementById("formMessage");
+const form = document.getElementById("essage");
 const contentInput = document.getElementById("content");
 const feedback = document.getElementById("formFeedback");
 const resetFilterBtn = document.getElementById("resetFilter");
